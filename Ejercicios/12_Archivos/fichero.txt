@@ -1,0 +1,3 @@
+Hola mundo desde Python
+Segunda línea del fichero de texto
+Tercera línea: aprendiendo manejo de ficheros

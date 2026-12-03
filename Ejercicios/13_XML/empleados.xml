@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<empleados>
+    <empleado>
+        <id>1</id>
+        <nombre>Juan</nombre>
+        <apellido>Lopez</apellido>
+        <email>juan@gmail.com</email>
+        <sueldo moneda="euros">47000</sueldo>
+    </empleado>
+    <empleado>
+        <id>2</id>
+        <nombre>Maria</nombre>
+        <apellido>Rodriguez</apellido>
+        <email>maria@hotmail.com</email>
+        <sueldo moneda="euros">62000</sueldo>
+    </empleado>
+    <empleado>
+        <id>3</id>
+        <nombre>Pedro</nombre>
+        <apellido>Sanz</apellido>
+        <email>pedro@gmail.com</email>
+        <sueldo moneda="euros">52000</sueldo>
+    </empleado>
+    <empleado>
+        <id>4</id>
+        <nombre>Laura</nombre>
+        <apellido>Arias</apellido>
+        <email>laura@gmail.com</email>
+        <sueldo moneda="euros">69000</sueldo>
+    </empleado>
+</empleados>
